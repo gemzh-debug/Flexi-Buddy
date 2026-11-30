@@ -1,4 +1,6 @@
-# Flexi Buddy 7.0 Professional
+# Flexi Buddy 7.0.12 Professional
+
+Live version: 7.0.12 (see index.html).
 
 Offline-first flexi-time work companion.
 
