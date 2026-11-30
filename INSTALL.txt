@@ -1,17 +1,9 @@
-FLEXI BUDDY 6.2.2 — HOME BUTTONS UPDATE
+FLEXI BUDDY — LIVE VERSION 7.0.12
 
-This update moves the Quick Actions buttons directly underneath Today's Progress / Flexi Coach.
+This file used to be the install note for 6.2.2. That version is out of date — do not follow the 6.2.2 steps below.
 
-1. Put these two files in the same folder as index.html:
-   - home-layout-update.js
-   - home-layout-update.css
+Live version is 7.0.12. Use the files in the repo root (index.html, app.js, styles.css) as they are.
 
-2. In index.html, add this line immediately after the existing styles.css line:
-   <link rel="stylesheet" href="home-layout-update.css?v=622">
-
-3. Add this line immediately before the closing </body> tag:
-   <script src="home-layout-update.js?v=622"></script>
-
-4. Save, then refresh/reopen Flexi Buddy.
-
-No stored work data is changed.
+Old 6.2.2 note, kept for history only:
+- It moved the Quick Actions buttons directly underneath Today's Progress / Flexi Coach.
+- It used home-layout-update.js and home-layout-update.css.
